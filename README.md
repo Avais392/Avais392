@@ -1,5 +1,5 @@
 <h1  align="left">Hi 👋, I'm Avais Muhib Ur Rasool (React Native Engineer)</h1>
-<p align="left" >Experienced mobile engineer, with a proven record of delivering top-notch app development and troubleshooting experiences, helped many startups develop their concepts/ideas into market-fit products, contributing to developing apps that have a user base of over more than 100K across the world. These apps cover domains like B2B e-commerce, healthcare, fitness products, and most importantly chat and payment systems.
+<p align="left" >Experienced full-stack engineer, with a proven record of delivering top-notch solutions development and troubleshooting experiences, helped many startups develop their concepts/ideas into market-fit products, contributing to developing apps that have a user base of over more than 100K across the world. These apps cover domains like B2B e-commerce, healthcare, fitness products, and most importantly chat and payment systems.
 </p> 
 <p>Over the past few years, I have also learned new technologies and developed skills to provide support for application architecture, and feature implementation and mentor my peers on best practices related to software development and engineering processes.</p>
 <br/>
