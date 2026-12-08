@@ -1,4 +1,4 @@
-### Avais Muhib Ur Rasool
+# Avais Muhib Ur Rasool
 
 Co-founder & CTO at [MirasAI](https://mirasai.net) · Lahore, Pakistan
 
